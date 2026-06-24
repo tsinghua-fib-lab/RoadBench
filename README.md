@@ -3,6 +3,8 @@
 [![Python Version](https://img.shields.io/badge/python-3.12+-blue.svg)](https://python.org/downloads/)
 [![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 
+Dataset: https://huggingface.co/datasets/tsinghua-fib-lab/RoadBench
+
 ## 🎯 Overview
 
 RoadBench evaluates MLLMs across six distinct tasks that are fundamental to road network understanding:
